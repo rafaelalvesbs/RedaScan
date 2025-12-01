@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedaScan - Corrija sua Redação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Incluir o script do Tesseract.js -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@2.1.1/dist/tesseract.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>RedaScan</h1>
+            <p>Corrija sua redação automaticamente</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <!-- Campo de envio da imagem -->
+                <input type="file" id="imagem" accept="image/*">
+                <button id="enviar">Enviar Redação</button>
+            </div>
+
+            <div class="resultado-section">
+                <h2>Resultado:</h2>
+                <pre id="resultado">Aguardando envio...</pre>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 RedaScan</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script> <!-- Arquivo JS do frontend -->
+</body>
+</html>
